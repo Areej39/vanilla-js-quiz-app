@@ -2,6 +2,10 @@
 
 A simple and responsive quiz application built with HTML, CSS, and JavaScript. Users can answer multiple-choice questions, receive instant feedback, track their score, and view their final result at the end of the quiz.
 
+## Live Demo
+
+https://areej39.github.io/vanilla-js-quiz-app/
+
 ## Features
 
 * Multiple-choice quiz questions
